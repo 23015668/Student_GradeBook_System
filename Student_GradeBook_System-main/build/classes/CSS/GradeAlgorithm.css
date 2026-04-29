@@ -1,0 +1,19 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jul 21, 2024, 6:40:55 PM
+    Author     : Tshifhungu jonathan
+*/
+.button {
+  -fx-background-color: skyblue;
+  -fx-text-fill: white;
+    
+    
+} 
+
+.root {
+     -fx-background-color:white;
+    
+}

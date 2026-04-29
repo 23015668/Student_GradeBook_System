@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="609.0" prefWidth="910.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="multiplescenes.StuffTest1PageController">
+    <stylesheets>
+        <URL value="@/CSS/stufftest1page.css" />
+    </stylesheets>
+   <children>
+      <AnchorPane prefHeight="38.0" prefWidth="922.0" style="-fx-background-color: darkgrey;">
+         <children>
+            <Label layoutX="41.0" layoutY="10.0" prefHeight="28.0" prefWidth="218.0" text="ASSESSMENT  MARKS">
+               <font>
+                  <Font size="19.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <TableView fx:id="tableview" layoutY="275.0" prefHeight="300.0" prefWidth="921.0">
+        <columns>
+          <TableColumn fx:id="setCourseNames" prefWidth="185.59998166561127" text="CourseName" />
+            <TableColumn fx:id="setTest1Marks" prefWidth="79.20001220703125" text="Test1Marks" />
+            <TableColumn fx:id="setTest2Marks" prefWidth="85.5999755859375" text="Test2Marks" />
+            <TableColumn fx:id="setAssignmentMarks" prefWidth="119.20001220703125" text="AssignmentMarks" />
+            <TableColumn fx:id="setSemesterMarks" prefWidth="105.59988403320312" text="SemesterMarks" />
+            <TableColumn fx:id="setFinalMarks" prefWidth="88.79998779296875" text="ExamMarks" />
+            <TableColumn fx:id="setExamMarks" prefWidth="86.4000244140625" text="FinalMarks" />
+            <TableColumn fx:id="setResults" prefWidth="204.0" text="Results" />
+        </columns>
+      </TableView>
+      <Button layoutX="376.0" layoutY="575.0" mnemonicParsing="false" onAction="#handleBackButton" prefHeight="26.0" prefWidth="87.0" text="Back" />
+      <Label layoutX="449.0" layoutY="82.0" text="1.Test1Marks" />
+      <Label layoutX="444.0" layoutY="120.0" text="2.Test2Marks" />
+      <Label layoutX="444.0" layoutY="156.0" prefHeight="21.0" prefWidth="152.0" text="3. AssignmentMarks" />
+      <Label layoutX="444.0" layoutY="197.0" text="4.ExamMarks" />
+      <TextField fx:id="Test2Marks" layoutX="636.0" layoutY="113.0" prefHeight="31.0" prefWidth="55.0" />
+      <TextField fx:id="AssignmentMarks" layoutX="636.0" layoutY="151.0" prefHeight="31.0" prefWidth="55.0" />
+      <TextField fx:id="ExamMarks" layoutX="636.0" layoutY="190.0" prefHeight="31.0" prefWidth="55.0" />
+      <TextField fx:id="Test1Marks" layoutX="636.0" layoutY="75.0" prefHeight="31.0" prefWidth="55.0" />
+      <Label layoutX="449.0" layoutY="47.0" text="Assement" />
+      <Label layoutX="5.0" layoutY="55.0" prefHeight="18.0" prefWidth="385.0" text="Enter StudentNumber of student you want to add marks on " />
+      <Label layoutX="636.0" layoutY="46.0" prefHeight="18.0" prefWidth="87.0" text="Marks" />
+      <Label layoutX="5.0" layoutY="74.0" prefHeight="18.0" prefWidth="386.0" text="and CourseName which you want to add marks on for the student" />
+      <Label layoutX="26.0" layoutY="105.0" text="1. StudentNumber :" />
+      <Label fx:id="setStudentNumber" layoutX="34.0" layoutY="168.0" prefHeight="18.0" prefWidth="87.0" text="2. CourseName :" />
+      <TextField fx:id="setStudentNumberByStuff" layoutX="153.0" layoutY="101.0" />
+      <MenuButton layoutX="153.0" layoutY="169.0" mnemonicParsing="false" text="View CourseNames">
+        <items>
+          <MenuItem mnemonicParsing="false" onAction="#handleDatabaseMarks" text="Database" />
+          <MenuItem mnemonicParsing="false" onAction="#handleOperatingSystemMarks" text="Operating_System " />
+            <MenuItem mnemonicParsing="false" onAction="#handleArtitificalMarks" text="Artificial Intelligence " />
+            <MenuItem mnemonicParsing="false" onAction="#handleImperativeMarks" text=" Imperative_Programming" />
+            <MenuItem mnemonicParsing="false" onAction="#handleHCIMarks" text="Human Computer Interaction" />
+        </items>
+      </MenuButton>
+      <Button layoutX="153.0" layoutY="208.0" mnemonicParsing="false" onAction="#handleEnteredMarks" prefHeight="26.0" prefWidth="134.0" text="View Entered Marks" />
+      <Button layoutX="636.0" layoutY="237.0" mnemonicParsing="false" onAction="#handleSaveButton" text="Save" />
+      <Button layoutX="153.0" layoutY="132.0" mnemonicParsing="false" onAction="#handleRegisteredStudents" prefHeight="26.0" prefWidth="150.0" text="View StudentNumbers" />
+   </children>
+</AnchorPane>
